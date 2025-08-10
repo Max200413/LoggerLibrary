@@ -1,0 +1,8 @@
+# Kompilator and Biblioteki
+*.o
+*.so
+*.a
+bin/
+
+#Vremennie files
+*~
